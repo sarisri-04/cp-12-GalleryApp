@@ -1,0 +1,18 @@
+/* Write your code here. */
+.thumbnail-item {
+  margin-right: 10px;
+}
+
+.thumbnail-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.thumbnail {
+  opacity: 0.5;
+}
+
+.active-thumbnail {
+  opacity: 1;
+}

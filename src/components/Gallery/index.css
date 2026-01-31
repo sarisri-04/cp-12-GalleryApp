@@ -1,0 +1,63 @@
+/* Write your code here. */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Roboto';
+}
+.app-container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.selected-image {
+  border-radius: 10px;
+  height: 80%;
+  width: 80%;
+  margin: 70px;
+}
+.heading {
+  font-size: 30px;
+  color: #1e293b;
+  padding-left: 20px;
+}
+.sub-heading {
+  font-size: 20px;
+  color: #64748b;
+  padding-left: 20px;
+}
+.thumbnails-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  /* padding-left: 20px; */
+  list-style-type: none;
+}
+@media screen and (max-width: 576px) {
+  .selected-image {
+    height: 70%;
+    width: 70%;
+  }
+  .heading {
+    font-size: 18px;
+  }
+  .sub-heading {
+    font-size: 12px;
+  }
+  .thumbnails-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 icons per row */
+    gap: 10px;
+    padding-left: 20px;
+    list-style-type: none;
+  }
+}
+@media screen and (min-width: 999px) {
+  .heading {
+    font-size: 60px;
+  }
+}
